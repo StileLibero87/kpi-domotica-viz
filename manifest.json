@@ -1,16 +1,17 @@
 {
-  "dataStudioManifest": {
-    "name": "KPI Domotica Responsive",
-    "organization": "Attilio",
-    "description": "KPI con immagine, delta colorati e sfondo trasparente",
-    "logoUrl": "https://stilelibero87.github.io/kpi-domotica-viz/Temp_esterna.png",
-    "components": [
-      {
-        "id": "kpi_domotica",
-        "name": "KPI Domotica Responsive",
-        "type": "WEB_COMPONENT",
-        "entryPoint": "script.js"
+  "name": "KPI Domotica Responsive",
+  "organization": "Attilio",
+  "description": "KPI con immagine, delta colorati e sfondo trasparente",
+  "logoUrl": "https://stilelibero87.github.io/kpi-domotica-viz/Temp_esterna.png",
+  "components": [
+    {
+      "id": "kpi_domotica",
+      "name": "KPI Domotica Responsive",
+      "description": "Visualizzazione KPI per domotica con icona e delta",
+      "iconUrl": "https://stilelibero87.github.io/kpi-domotica-viz/Temp_esterna.png",
+      "resource": {
+        "js": "https://stilelibero87.github.io/kpi-domotica-viz/script.js"
       }
-    ]
-  }
+    }
+  ]
 }
