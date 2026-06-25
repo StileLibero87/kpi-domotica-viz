@@ -1,25 +1,33 @@
-c// Importa dinamicamente il CSS
+const dscc = require('@google/dscc');
+
 const style = document.createElement("link");
 style.rel = "stylesheet";
 style.href = "style.css";
 document.head.appendChild(style);
 
-const dscc = require('@google/dscc');
-
 function drawViz(data) {
-  const row = data.tables.DEFAULT[0];
+  const table = data.tables.DEFAULT;
+  const headers = table.headers;
+  const row = table.rows[0];
 
-  const iconUrl = row.icon;
-  const value = row.value;
-  const delta24 = row.delta24;
-  const delta7 = row.delta7;
+  const getValue = (fieldName) => {
+    const idx = headers.findIndex(h => h.name === fieldName);
+    return idx >= 0 ? row[idx] : null;
+  };
+
+  const iconUrl = getValue("icon");
+  const value = getValue("value");
+  const delta24 = Number(getValue("delta24"));
+  const delta7 = Number(getValue("delta7"));
+
+  document.body.innerHTML = "";
 
   const wrapper = document.createElement("div");
   wrapper.className = "wrapper";
 
   const img = document.createElement("img");
   img.className = "icon";
-  img.src = iconUrl;
+  img.src = iconUrl || "";
 
   const textBlock = document.createElement("div");
   textBlock.className = "text-block";
@@ -39,11 +47,8 @@ function drawViz(data) {
   textBlock.appendChild(valueEl);
   textBlock.appendChild(d24);
   textBlock.appendChild(d7);
-
   wrapper.appendChild(img);
   wrapper.appendChild(textBlock);
-
-  document.body.innerHTML = "";
   document.body.appendChild(wrapper);
 }
 
