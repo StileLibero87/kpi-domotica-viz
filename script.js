@@ -1,3 +1,9 @@
+c// Importa dinamicamente il CSS
+const style = document.createElement("link");
+style.rel = "stylesheet";
+style.href = "style.css";
+document.head.appendChild(style);
+
 const dscc = require('@google/dscc');
 
 function drawViz(data) {
