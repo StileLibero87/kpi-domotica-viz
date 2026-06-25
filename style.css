@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent !important;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.value {
+  font-size: 2.4em;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.delta {
+  font-size: 1.2em;
+  font-weight: 500;
+}
+
+.up {
+  color: #4caf50;
+}
+
+.down {
+  color: #f44336;
+}
+
+.equal {
+  color: #9e9e9e;
+}

@@ -1,0 +1,12 @@
+{
+  "visualization": {
+    "id": "kpi-domotica",
+    "label": "KPI Domotica Responsive",
+    "icon": "home",
+    "description": "KPI con immagine, delta colorati e sfondo trasparente"
+  },
+  "components": {
+    "script": ["script.js"],
+    "style": ["style.css"]
+  }
+}
